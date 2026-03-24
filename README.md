@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Rodgers Mbaabu
 
-<!--
-**EngMbaabu/EngMbaabu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | Backend-Focused  
+📍 Nairobi, Kenya  
 
-Here are some ideas to get you started:
+I build scalable software systems that solve real-world problems — from business management platforms to property systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Tech Stack
+
+- **Languages:** Python, Java, PHP, SQL  
+- **Frameworks:** Django, Flask, React, Node.js  
+- **Mobile:** React Native  
+- **Databases:** PostgreSQL, MySQL  
+- **Cloud:** Azure, Google Cloud  
+
+---
+
+## 🔥 Projects
+
+- 💇 Salon & Spa Management System  
+- 🏠 Property Pulse (Real Estate Management)  
+- 🔍 House Finder Platform  
+- 📊 Multi-branch POS Systems  
+
+---
+
+## 📫 Contact Me
+
+- Email: rodgersmbaabu21@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/rodgers-mbaabu-876b98359  
+
+---
+
+⚡ I focus on building systems that actually work in real business environments.
